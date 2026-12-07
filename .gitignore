@@ -1,0 +1,8 @@
+# Stored chunks and notebooks: test data, never committed.
+data/
+
+# The compiled binary from `go build -o coffer ./cmd/coffer`.
+/coffer
+
+# macOS folder metadata.
+.DS_Store
